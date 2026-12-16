@@ -5,9 +5,11 @@
 
 **Live site:** [music.mycal.net](https://music.mycal.net)
 
-## New Song: Christmas in Cabo
+## New Single: Christmas in Cabo
 
-[**Christmas in Cabo**](https://music.mycal.net/singles/christmas-in-cabo/) is a laid-back beach country Christmas song from Cabo San Lucas (2026). It leads the homepage, with a player, lyrics and credits on its own page.
+[**Christmas in Cabo**](https://music.mycal.net/singles/christmas-in-cabo/) is a laid-back beach country Christmas song from Cabo San Lucas, released December 9, 2026. It leads the homepage, with a player, lyrics and credits on its own page.
+
+**[Stream Christmas in Cabo everywhere](https://distrokid.com/hyperfollow/mycal/christmas-in-cabo)**
 
 ## New Album: North Shore Kinda Heaven
 
