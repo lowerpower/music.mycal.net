@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>music.mycal.net — Albums by Mycal</title>
-  <meta name="description" content="Discover Mycal's music catalog, including North Shore Kinda Heaven and Ashes and Echoes – Songs from the Playa.">
+  <meta name="description" content="Hear Christmas in Cabo, the new song by Mycal, plus the albums North Shore Kinda Heaven and Ashes and Echoes – Songs from the Playa.">
   <link rel="icon" type="image/png" href="https://music.mycal.net/favicon-96x96.png" sizes="96x96">
   <link rel="icon" type="image/svg+xml" href="https://music.mycal.net/favicon.svg">
   <link rel="shortcut icon" href="https://music.mycal.net/favicon.ico">
@@ -308,12 +308,39 @@
   "@type": "CollectionPage",
   "name": "Mycal Music - Albums",
   "url": "https://music.mycal.net/",
-  "description": "Albums and tracks by Mycal, including North Shore Kinda Heaven and Ashes and Echoes",
+  "description": "Albums and tracks by Mycal, including Christmas in Cabo, North Shore Kinda Heaven and Ashes and Echoes",
   "publisher": {
     "@type": "Person",
     "@id": "https://blog.mycal.net/about/#mycal"
   },
   "hasPart": [
+    {
+      "@type": "MusicRecording",
+      "@id": "https://music.mycal.net/singles/christmas-in-cabo/#recording",
+      "name": "Christmas in Cabo",
+      "url": "https://music.mycal.net/singles/christmas-in-cabo/",
+      "duration": "PT3M38S",
+      "genre": [
+        "Country",
+        "Beach Country",
+        "Holiday",
+        "Christmas"
+      ],
+      "byArtist": {
+        "@type": "Person",
+        "@id": "https://blog.mycal.net/about/#mycal"
+      },
+      "recordLabel": {
+        "@type": "Organization",
+        "@id": "https://music.mycal.net/#mycal-music"
+      },
+      "copyrightYear": 2026,
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://music.mycal.net/singles/christmas-in-cabo/images/christmas-in-cabo-cover.jpg",
+        "caption": "Christmas in Cabo cover art"
+      }
+    },
     {
       "@type": "MusicAlbum",
       "@id": "https://music.mycal.net/albums/north-shore-kinda-heaven",
@@ -779,14 +806,19 @@
 
   <main>
     <section class="hero">
-      <img src="albums/north-shore-kinda-heaven/images/NorthShoreKindaHeaven-cover.jpg" alt="North Shore Kinda Heaven album cover by Mycal" width="1024" height="1024">
+      <img src="singles/christmas-in-cabo/images/christmas-in-cabo-cover.jpg" alt="Christmas in Cabo cover by Mycal: a family of five on the beach holding their flip-flops, with the Arch of Cabo San Lucas and a cruise ship behind them" width="1200" height="1200">
       <div class="hero-content">
-        <p class="meta">North Shore Kinda Heaven • Country Americana • July 3, 2026</p>
-        <h1>Stories from the North Shore of Clear Lake.</h1>
-        <p>Mycal's new Clear Lake album leads with Konocti Sunset, a country ballad for boat-in nights, old ticket stubs, and the mountain glowing over the water.</p>
+        <p class="meta">New Song • Beach Country • Christmas 2026</p>
+        <h1>Christmas in Cabo</h1>
+        <p>Christmas in Cabo San Lucas with Mary and the three boys, different every year: Plaza Náutica one year, off the cruise ship the next, with family and friends.</p>
+        <div class="track-embed" style="flex:0 0 auto;">
+          <audio controls preload="none" aria-label="Christmas in Cabo by Mycal" style="width:100%;">
+            <source src="singles/christmas-in-cabo/Christmas_in_Cabo.mp3" type="audio/mpeg">
+          </audio>
+        </div>
         <div class="button-row">
-          <a class="button" href="albums/north-shore-kinda-heaven/">View Album</a>
-          <a class="button" href="albums/north-shore-kinda-heaven/tracks/konocti-sunset.html">Konocti Sunset</a>
+          <a class="button" href="singles/christmas-in-cabo/">Song Page &amp; Lyrics</a>
+          <a class="button" href="albums/north-shore-kinda-heaven/">North Shore Kinda Heaven</a>
           <a class="button" href="albums/ashes-and-echoes/">Ashes and Echoes</a>
         </div>
       </div>
@@ -812,6 +844,7 @@
             </div>
             <div class="button-row">
               <a class="button" href="https://music.mycal.net/albums/north-shore-kinda-heaven/">View Album</a>
+              <a class="button" href="https://music.mycal.net/albums/north-shore-kinda-heaven/tracks/konocti-sunset.html">Konocti Sunset</a>
             </div>
           </div>
         </article>

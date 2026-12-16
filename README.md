@@ -5,6 +5,10 @@
 
 **Live site:** [music.mycal.net](https://music.mycal.net)
 
+## New Song: Christmas in Cabo
+
+[**Christmas in Cabo**](https://music.mycal.net/singles/christmas-in-cabo/) is a laid-back beach country Christmas song from Cabo San Lucas (2026). It leads the homepage, with a player, lyrics and credits on its own page.
+
 ## New Album: North Shore Kinda Heaven
 
 [**North Shore Kinda Heaven**](https://music.mycal.net/albums/north-shore-kinda-heaven/) is Mycal's new country-Americana concept album, released July 3, 2026.
@@ -52,6 +56,8 @@ This static website publishes albums, streaming audio, lyrics, credits, and trac
 │   └── ashes-and-echoes/
 │       ├── index.html           # Previous album page
 │       └── tracks/              # Fourteen individual track pages
+├── singles/
+│   └── christmas-in-cabo/       # Song page, MP3 and cover
 ├── cronosonics/                 # Cronosonics projects
 ├── series/                      # Music series pages
 ├── assets/
